@@ -1,0 +1,9 @@
+numpy>=1.24
+torch
+transformers<5
+accelerate
+peft
+trl
+datasets
+bitsandbytes ; platform_system == "Linux"
+sentence-transformers

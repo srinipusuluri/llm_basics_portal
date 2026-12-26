@@ -25,6 +25,7 @@ It follows the same classroom layout as [Python Zero-to-Practice](https://srinip
 | 🚀 | **Real-world versions** | Hugging Face snippets for the same ideas, with an Open in Colab button. |
 | 🧪 | **Colab labs** | Run a real LLM, LoRA fine-tune it, and QLoRA with TRL on a free GPU. |
 | 🐙 | **Code on GitHub** | Every lesson is a `.py` file in this repository, with a README per folder. |
+| 📖 | **LLM Terminology tab** | About 60 key terms (token, embedding, attention, LoRA, QLoRA, PEFT…) in one or two lines each, with links to the lessons. |
 | 🧠 | **60-question quiz** | 12 questions per track, practice and exam modes, and a PDF certificate. |
 | 🌗 | **Themes** | Midnight, ocean, violet and light. |
 
